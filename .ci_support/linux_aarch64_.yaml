@@ -22,6 +22,8 @@ fontconfig:
 - '2'
 freetype:
 - '2'
+gettext:
+- '1'
 glib:
 - '2'
 libheif:
